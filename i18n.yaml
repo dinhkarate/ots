@@ -944,6 +944,56 @@ translations:
       tooltip-burn-secret: Знищити секрет негайно!
       tooltip-copy-to-clipboard: Скопіювати до буферу обміну
       tooltip-download-as-file: Завантажити як файл
+  vi:
+    translators:
+      - dinhkarate
+    translations:
+      alert-insecure-environment: Bạn đang truy cập máy chủ này qua kết nối không an toàn. Bạn sẽ không thể tạo hoặc đọc bí mật.
+      alert-secret-not-found: Đây không phải bí mật bạn đang tìm&hellip; - Nếu bạn nghĩ bí mật lẽ ra phải ở đây, có thể nó đã bị lộ vì người khác đã mở liên kết trước.
+      alert-something-went-wrong: Đã có lỗi xảy ra. Thành thật xin lỗi bạn&hellip;
+      btn-create-secret: Tạo bí mật!
+      btn-create-secret-processing: Đang tạo bí mật…
+      btn-new-secret: Bí mật mới
+      btn-reveal-secret: Cho tôi xem bí mật!
+      btn-reveal-secret-processing: Đang giải mã bí mật…
+      btn-show-explanation: Cơ chế hoạt động thế nào?
+      btn-theme-switcher-auto: Tự động
+      expire-default: Thời hạn mặc định
+      expire-n-days: '{n} ngày | {n} ngày'
+      expire-n-hours: '{n} giờ | {n} giờ'
+      expire-n-minutes: '{n} phút | {n} phút'
+      expire-n-seconds: '{n} giây | {n} giây'
+      items-explanation:
+        - Bạn nhập bí mật vào ô trên trang này
+        - Trình duyệt của bạn mã hóa bí mật bằng một mật khẩu được tạo ngẫu nhiên
+        - Chỉ bí mật đã mã hóa được gửi lên máy chủ (cả bí mật gốc lẫn mật khẩu đều không bao giờ được gửi đi!)
+        - Máy chủ lưu bí mật đã mã hóa trong một khoảng thời gian nhất định
+        - Bạn gửi cho người nhận URL được hiển thị, trong đó có ID và mật khẩu giải mã
+        - 'Người nhận chỉ xem được bí mật đúng một lần: nếu họ không xem được, có thể người khác đã xem trước!'
+        - Sau khi bí mật đã mã hóa được lấy về một lần, nó sẽ bị xóa khỏi máy chủ
+      label-expiry: 'Hết hạn sau:'
+      label-secret-data: 'Nội dung bí mật:'
+      label-secret-files: 'Đính kèm tệp:'
+      text-attached-files: Người gửi đã đính kèm tệp vào bí mật này. Hãy chắc chắn rằng bạn tin tưởng người gửi, vì các tệp này chưa được kiểm tra!
+      text-burn-hint: Đừng tự mở URL này, vì làm vậy sẽ hủy bí mật. Chỉ cần gửi nó cho người khác!
+      text-burn-time: 'Nếu chưa ai xem, bí mật này sẽ tự động bị xóa vào lúc:'
+      text-hint-burned: <strong>Lưu ý:</strong> Bạn chỉ thấy nội dung này một lần. Khi bạn tải lại trang, bí mật sẽ biến mất, vì vậy hãy sao chép nó ngay&hellip;
+      text-invalid-files-selected: Có ít nhất một tệp đã chọn không được phép đính kèm.
+      text-max-filesize: 'Dung lượng tối đa: {maxSize}'
+      text-max-filesize-exceeded: 'Các tệp bạn chọn quá lớn để đính kèm: {curSize} / {maxSize}'
+      text-powered-by: Vận hành bởi
+      text-pre-reveal-hint: Để xem bí mật, hãy bấm nút này, nhưng lưu ý rằng làm vậy sẽ hủy bí mật. Bạn chỉ xem được một lần!
+      text-pre-url: 'Bí mật của bạn đã được tạo và lưu tại URL này:'
+      text-secret-burned: Bí mật đã được hủy thành công.
+      text-secret-create-disabled: Máy chủ này đã tắt tính năng tạo bí mật mới.
+      title-explanation: Cách hoạt động&hellip;
+      title-new-secret: Tạo bí mật mới
+      title-reading-secret: Đang đọc bí mật của bạn&hellip;
+      title-secret-create-disabled: Đã tắt tính năng tạo bí mật…
+      title-secret-created: Đã tạo bí mật!
+      tooltip-burn-secret: Hủy bí mật ngay!
+      tooltip-copy-to-clipboard: Sao chép vào bộ nhớ tạm
+      tooltip-download-as-file: Tải xuống dưới dạng tệp
   zh:
     translators:
       - YongJie-Xie
